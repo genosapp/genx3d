@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 182.31 38.8" style="enable-background:new 0 0 182.31 38.8;" xml:space="preserve">
+<style type="text/css">
+	.logo-accent{fill:#DE4959;}
+	.logo-text{fill:#FFFFFF;}
+	.logo-word{font-family:Arial, Helvetica, sans-serif; font-weight:800; font-size:26px; letter-spacing:0.5px;}
+</style>
+<g>
+	<!-- Stylized "G" accent mark, replacing the original V mark -->
+	<path class="logo-accent" d="M19.4,4.2c-8.5,0-15.4,6.9-15.4,15.4s6.9,15.4,15.4,15.4c5.1,0,9.6-2.5,12.4-6.3l-4.8-3.5
+		c-1.7,2.4-4.5,3.9-7.6,3.9c-5.2,0-9.4-4.2-9.4-9.5s4.2-9.5,9.4-9.5c2.6,0,5,1.1,6.7,2.8l4.2-4.2C27.2,5.9,23.5,4.2,19.4,4.2z
+		 M19.9,17.4v5.1h8.6c-0.4,2.1-1.5,3.9-3,5.2v0.1l4.8,3.5c2.8-2.6,4.5-6.4,4.5-11c0-1.1-0.1-2.1-0.3-3.1H19.9z"/>
+</g>
+<text x="40" y="27" class="logo-text logo-word">GenX 3D</text>
+</svg>
